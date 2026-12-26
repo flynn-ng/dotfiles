@@ -17,9 +17,6 @@
 
     starship
 
-    podman
-    podman-compose
-
     claude-code
 
     bitwarden-cli

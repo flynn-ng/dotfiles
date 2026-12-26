@@ -2,12 +2,11 @@
   homebrew = {
     enable = true;
     brews = [
-
+      "podman"
     ];
     casks = [
-      "podman-desktop"
       "the-unarchiver"
-      "arc"
+      "firefox"
       "keycastr"
       "cloudflare-warp"
       "steam"

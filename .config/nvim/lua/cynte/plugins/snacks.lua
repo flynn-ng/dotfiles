@@ -94,10 +94,9 @@ return {
 			enabled = true,
 			sources = {
 				explorer = {
-					ignored = true,
-					hidden = true,
-					diagnostics = false,
-					layout = { preset = "vertical", preview = false, cycle = false, auto_hide = { "input" } },
+					ignored = false,
+					hidden = false,
+					layout = { preset = "vertical", preview = false, cycle = false },
 					auto_close = true,
 					win = {
 						list = {

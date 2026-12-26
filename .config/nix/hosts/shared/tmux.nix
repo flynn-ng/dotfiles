@@ -126,6 +126,9 @@ in
       set -g @powerkit_plugin_datetime_format " %d/%m %I:%M %p"
       set -g @yank_action 'copy-pipe'
 
+      # Powerkit needs Bash 5.2+; macOS /bin/bash is 3.2, so put Nix bash first
+      set-environment -g PATH "${pkgs.bash}/bin:$PATH"
+
       # Load plugins
       ${pluginConfig}
     '';

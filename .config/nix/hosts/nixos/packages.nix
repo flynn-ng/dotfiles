@@ -29,5 +29,6 @@
 
     ssss
     imagemagick
+    firefox
   ];
 }
