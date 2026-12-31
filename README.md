@@ -1,4 +1,4 @@
-# dotfile
+# dotfiles
 
 A declarative, reproducible system configuration using **Nix flakes** — supporting both macOS (nix-darwin) and WSL (NixOS-WSL) from a single source of truth. Consistent [Cyberdream](https://github.com/scottmckendry/cyberdream.nvim) theming across every tool.
 
@@ -40,7 +40,7 @@ Follow the official guide: https://github.com/nix-darwin/nix-darwin
 ### 2. Clone this repo
 
 ```sh
-git clone https://github.com/flynn-ng/dotfile ~/dotfile
+git clone https://github.com/flynn-ng/dotfiles ~/dotfiles
 ```
 
 ### 3. Install Rosetta (Apple Silicon)
@@ -52,22 +52,22 @@ softwareupdate --install-rosetta
 ### 4. Apply the flake
 
 ```sh
-cd ~/dotfile/.config/nix
+cd ~/dotfiles/.config/nix
 sudo nix flake update
 sudo nix run nix-darwin -- switch --flake .#cynte
 ```
 
-### 5. Symlink dotfile with stow
+### 5. Symlink dotfiles with stow
 
 ```sh
-cd ~/dotfile
+cd ~/dotfiles
 stow -t ~ .
 ```
 
 ### Subsequent updates
 
 ```sh
-darwin-rebuild switch --flake ~/dotfile/.config/nix#cynte
+darwin-rebuild switch --flake ~/dotfiles/.config/nix#cynte
 ```
 
 ### What nix-darwin configures
@@ -89,28 +89,28 @@ Follow the official guide: https://github.com/nix-community/NixOS-WSL
 ### 2. Clone this repo
 
 ```sh
-git clone https://github.com/flynn-ng/dotfile ~/dotfile
+git clone https://github.com/flynn-ng/dotfiles ~/dotfiles
 ```
 
 ### 3. Apply the flake
 
 ```sh
-cd ~/dotfile/.config/nix
+cd ~/dotfiles/.config/nix
 sudo nix flake update
 sudo nixos-rebuild switch --flake .#WSL
 ```
 
-### 4. Symlink dotfile with stow
+### 4. Symlink dotfiles with stow
 
 ```sh
-cd ~/dotfile
+cd ~/dotfiles
 stow -t ~ .
 ```
 
 ### Subsequent updates
 
 ```sh
-sudo nixos-rebuild switch --flake ~/dotfile/.config/nix#WSL
+sudo nixos-rebuild switch --flake ~/dotfiles/.config/nix#WSL
 ```
 
 > **Note:** Install FiraCode Nerd Font on **Windows** (not via Nix) so your terminal emulator can render Nerd Font glyphs. Download from https://www.nerdfonts.com/font-downloads
